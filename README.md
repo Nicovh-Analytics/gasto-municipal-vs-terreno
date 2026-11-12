@@ -1,4 +1,6 @@
-# Auditoría de eficiencia del gasto municipal vs. estado físico de la infraestructura
+# gasto-municipal-vs-terreno
+
+Contraste entre el gasto municipal declarado y el estado físico de la infraestructura pública, por comuna.
 
 Contrasta, a nivel comuna, lo que los municipios declaran gastar (SINIM / BEP) con el estado
 físico observado (SIEDU, encuesta INE 2019 de plazas y fotos de terreno propias).
@@ -13,6 +15,7 @@ Fase 0: datos de gasto cargados (BEP 2025). Pendiente: matriz SIEDU, años 2020-
 - `src/pruebas_desviacion.py`: pruebas de consistencia sobre esa tabla.
 - `src/auditar_siedu.py`: inspección y cobertura de la matriz SIEDU.
 - `docs/decisiones.md`: decisiones, alcance y límites conocidos.
+- `LICENSE`: MIT (igual que tus otros repos). Los datos de origen mantienen la licencia de cada fuente.
 - `data/raw/`: originales descargados de la fuente oficial (no se versionan).
 - `data/processed/`: tablas derivadas (no se versionan).
 
