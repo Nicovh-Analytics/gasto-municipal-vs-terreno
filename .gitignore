@@ -1,7 +1,4 @@
 # Datos pesados o con coordenadas: no se versionan (ver data/README.md)
-data/raw/*
-data/processed/*
-fotos/*
 !.gitkeep
 __pycache__/
 *.pyc
